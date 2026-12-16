@@ -1,0 +1,2 @@
+# AI coding-agent session transcript (summary of record)
+User (@andiodangs) asked to enter a free make.fun Minis contest. Agent chose "Tiny Maze Shortest Path: Fewest Python Bytes Wins" ($2, free, ends 17 Dec 2026 01:00 UTC) over larger but harder/later minis, read the official brief, wrote a golfed BFS solver in main.py supporting stdin and /input->/output file modes, verified the public sample (5, -1) and a trivial case locally. No submission in this session.
